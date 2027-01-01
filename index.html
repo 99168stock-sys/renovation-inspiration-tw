@@ -103,7 +103,7 @@ footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
 }
 @media(min-width:1500px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}} /* 超寬螢幕卡片 4 欄 */
 @media(min-width:1024px) and (hover:hover){.card{transition:transform .15s,box-shadow .15s}.card:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0096d622}}
-</style><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="裝潢靈感家"><meta name="theme-color" content="#039be5"></head><body>
+.keybox{background:#f7fbff;border:1px solid #d7e9f7;border-radius:12px;padding:10px 12px;margin:8px 0;font-size:14px;line-height:1.55}.keybox p{margin:4px 0}.keybox b{color:#0277bd}.keybox .pain b{color:#c62828}</style><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="裝潢靈感家"><meta name="theme-color" content="#039be5"></head><body>
 <header><div class="bell">鈴</div><b>裝潢靈感家</b>
 <button class="hbtn" id="installBtn">安裝App</button><button class="hbtn" onclick="openModal('logModal')">更新紀錄</button>
 <button class="hbtn" onclick="openModal('favModal')">收藏碼</button></header>
@@ -236,6 +236,17 @@ function render(){renderFilters();
  $('moreWrap').style.display=list.length>showN?'block':'none';
  if(list.length>showN)$('moreBtn').textContent='載入更多（還有 '+(list.length-showN)+' 筆）';
  renderActive();}
+
+function cleanTxt(x){return (x||'').replace(/（頻道：[^）]*）/g,'').replace(/完整內容看原片。?/g,'').replace(/重點看原片完整說明，?/g,'').replace(/^[^：]{1,12}擷錄：/,'').trim();}
+function highlight(it){let d=cleanTxt(it.d); if(d.length<18)d=cleanTxt(it.t.replace(/【[^】]+】/g,'').replace(/（影片）/g,''))+'。'+d; return d.length>110?d.slice(0,110)+'…':d;}
+function painTxt(it){if(it.pit)return cleanTxt(it.pit).replace(/^痛點提醒：/,'');
+ const d=cleanTxt(it.d); const m=d.split(/[。；]/).find(x=>/勿|不要|避免|注意|核對|確認|需|下單前|尺寸|塞不下|待複查|可能已結束/.test(x));
+ if(m)return m.trim()+'。';
+ if(it.price)return '價格與庫存會變，下單前核對尺寸、安裝條件與抓價日期'+(it.grab||'')+'。';
+ if(String(it.c).includes('高雄設計公司'))return '簽約前確認設計費、工程費、監工方式與保固範圍，勿只看案例照片。';
+ if(it.a3)return cleanTxt(it.a3);
+ return '套用前先對照自家坪數、尺寸、預算與生活習慣，勿直接照抄。';}
+function keybox(it){return '<div class="keybox"><p><b>亮點：</b>'+highlight(it)+'</p><p class="pain"><b>痛點／注意：</b>'+painTxt(it)+'</p></div>';}
 function card(it){ /* 卡片預設收合：標題＋標籤＋白底區 */
  const tags=[...it.s,it.p,it.b].map(x=>'<span>'+x+'</span>').join('')
   +(it.a3?'<span class="a3tag">A3對照</span>':'');
@@ -243,11 +254,11 @@ function card(it){ /* 卡片預設收合：標題＋標籤＋白底區 */
   +(it.ch?'<span>'+it.ch+'</span>':'')
   +(it.price?'<span class="priceTag">NT$'+it.price.toLocaleString()+'・抓價 '+it.grab+(stale(it)?'・待複查':'')+'</span>':'')+'</div>';
  return '<article class="card"><div class="visual"><div class="icon">'+(Array.isArray(it.c)?it.c[0][0]:it.c[0])+'</div><div><div class="cat">'+it.c+(it.vid?'・影片':'')+'</div><h2>'+it.t+'</h2></div><div class="thumb" title="真實照片縮圖">'+((it.img||it.vid)?'<img loading="lazy" decoding="async" alt="" src="'+(it.img||('https://i.ytimg.com/vi/'+it.vid+'/hqdefault.jpg'))+'" onerror="this.remove()">':'<i style="background:'+sw(it.col)+'"></i><i style="background:#F2EFEA"></i><i style="background:#E6E1DA"></i>')+'</div></div>'
- +meta+'<div class="tags">'+tags+'</div><div class="acts">'
+ +meta+keybox(it)+'<div class="tags">'+tags+'</div><div class="acts">'
  +'<button class="ghost" onclick="toggleDetail(\''+it.id+'\',this)">展開重點</button>'
  +'<button class="ghost'+(favs.has(it.id)?' on':'')+'" onclick="toggleFav(\''+it.id+'\')">'+(favs.has(it.id)?'已收藏':'收藏')+'</button></div>'
  +'<div class="detail" id="d-'+it.id+'"></div></article>';}
-function detail(it){let h='<p>'+it.d+'</p>';
+function detail(it){let h=keybox(it)+'<p><b>詳細重點：</b>'+it.d+'</p>';
  if(it.ch)h+='<p><b>頻道專區：</b>'+it.ch+'<br><b>預算：</b>'+(it.bud||'未公開')+'　<b>坪數：</b>'+(it.ping2||'未公開')
  +'<br><b>時間戳：</b>'+(it.ts&&it.ts.length?it.ts.join('；'):'原片未公開章節')+(it.pit?'<br><b>避坑：</b>'+it.pit:'')+'</p>';
  if(it.a3)h+='<p><b>以山Ai對照：</b>'+it.a3+'</p>';
