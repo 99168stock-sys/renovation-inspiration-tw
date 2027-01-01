@@ -331,6 +331,8 @@ footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
 <script>
 /* ===== 程式區（資料在上方 JSON，程式與資料分離） ===== */
 const DATA=JSON.parse(document.getElementById('data').textContent);
+/* 排行榜分數格式統一：物件轉陣列，避免卡片渲染中斷 */
+DATA.forEach(it=>{if(it.sc&&!Array.isArray(it.sc))it.sc=[it.sc.voice,it.sc.cp,it.sc.design,it.sc.service];});
 const DIMS=[["c","分類",["客廳","廚房","房間","浴室","家電","玄關陽台","痛點解法","特價電器家具","品牌排行榜","高雄設計公司","設計好點子"]],
 ["s","風格",["北歐","日式","北歐日式","現代","無印","奶油","侘寂","工業","輕奢","美式"]],
 ["b","預算",["30萬內","30-60萬","60-100萬","100萬以上"]],
