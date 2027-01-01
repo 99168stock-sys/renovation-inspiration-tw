@@ -143,7 +143,7 @@ footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
 
 <nav><button onclick="scrollTo({top:0,behavior:'smooth'})">首頁</button><button onclick="document.getElementById('filters').scrollIntoView({behavior:'smooth'})">分類篩選</button><button onclick="toggleFavOnly(true)">我的收藏</button><button onclick="document.getElementById('a3zone').scrollIntoView({behavior:'smooth'})">以山Ai專區</button><button onclick="openModal('logModal')">更新紀錄</button></nav>
 
-<div class="modal" id="logModal"><div class="sheet"><h2>更新紀錄</h2><p><b>2027-01-01 與 Gemini 討論後體驗改進（資料仍 747 筆）</b>：新增快速入口（最新／好點子／痛點／特價／高雄設計公司／收藏）與已選篩選列可一鍵清除；首頁 A3 尺寸色票改收合、格局圖延遲載入；搜尋可查頻道／避坑／A3對照並加防抖；卡片先顯示發布日／頻道／價格重點、標籤精簡、展開才建立細節與影片；列表分批顯示前 60 筆再載入更多，手機捲動更順。</p><p><b>2027-01-01 每張卡註明發布日期＋查核日期，依發布日期最新優先</b>：展開重點同時顯示發布日期與查核日期，卡片標籤也顯示發布日；預設排序改依發布日期新→舊（越新的設計/特價越前面），特價無發布日者以抓價日計、其餘未查到者排在後面並標「未查到」，不用查核日冒充。本次查證到發布日（約，依搜尋索引天數換算）144 筆，其餘 603 筆標未查到，凌晨排程每天新資料必填發布日期並續補舊資料。</p>
+<div class="modal" id="logModal"><div class="sheet"><h2>更新紀錄</h2><p><b>2027-01-01 家具／電器細分類（資料仍 747 筆）</b>：新增「家具細分」（沙發／床墊／桌椅／櫃類／燈具）與「電器細分」（冰箱／洗衣／冷氣／電視／廚電／淨水／瞬熱）篩選列，依標題與重點自動分門別類，計數與分類、頻道、風格、預算、搜尋即時聯動，0 筆反灰；卡片標籤也顯示細分類。</p><p><b>2027-01-01 與 Gemini 討論後體驗改進（資料仍 747 筆）</b>：新增快速入口（最新／好點子／痛點／特價／高雄設計公司／收藏）與已選篩選列可一鍵清除；首頁 A3 尺寸色票改收合、格局圖延遲載入；搜尋可查頻道／避坑／A3對照並加防抖；卡片先顯示發布日／頻道／價格重點、標籤精簡、展開才建立細節與影片；列表分批顯示前 60 筆再載入更多，手機捲動更順。</p><p><b>2027-01-01 每張卡註明發布日期＋查核日期，依發布日期最新優先</b>：展開重點同時顯示發布日期與查核日期，卡片標籤也顯示發布日；預設排序改依發布日期新→舊（越新的設計/特價越前面），特價無發布日者以抓價日計、其餘未查到者排在後面並標「未查到」，不用查核日冒充。本次查證到發布日（約，依搜尋索引天數換算）144 筆，其餘 603 筆標未查到，凌晨排程每天新資料必填發布日期並續補舊資料。</p>
 <p><b>2027-01-01 改名「裝潢靈感家」＋預設最新優先</b>：網站與 App 名稱改為裝潢靈感家；最新設計點子、特價、家具預設排最前面（依查核日期新→舊，同日以最新加入在前），每天凌晨檢查新點子／新特價／新家具行／好產品並更新。</p>
 <p><b>2027-01-01 新增國際智家設計師Gabo頻道專區（新增 83 支，總數 747 筆）</b>：暴力式掃描 Gabo Shorts/影片，擷錄裝修建議/痛點/設計建議 83 支（其中痛點型 57 支雙分類歸入痛點解法），嵌入原片＋中文重點＋避坑＋以山Ai對照；頻道專區新增「國際智家設計師Gabo」可單看並與分類交叉計數。搜尋索引未收錄的影片未編造，凌晨排程續掃補齊。</p>
 <p><b>2027-01-01 痛點解法補頻道專區（總數仍 664 筆）</b>：裝修小武郎 21 支＋大蘇有室/大蘇講室 34 支痛點影片（避坑/後悔/災難/地雷/錢坑等）改雙分類，同時歸入「設計好點子」與「痛點解法」，痛點解法 38→93 筆；點痛點解法時頻道專區正常顯示計數不再全反灰。頻道名正名為大蘇有室。</p>
@@ -170,8 +170,11 @@ footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
 另加真實特價（附抓價日，7天轉待複查）與高雄設計公司（官網查證）；每筆必填 pub 發布日期（實際發布日，查不到填未查到，禁用查核日冒充）與 chk 查核日期，展開重點兩者都顯示；預設依發布日期最新優先。更新寫入更新紀錄，同步 GitHub 中文 commit 後驗證公開版。 */
 const DATA=JSON.parse(document.getElementById('data').textContent);
 /* 排行榜分數格式統一：物件轉陣列，避免卡片渲染中斷 */
-DATA.forEach((it,i)=>{it._seq=i;it._q=(it.t+' '+it.d+' '+(Array.isArray(it.c)?it.c.join(' '):it.c)+' '+it.s.join(' ')+' '+(it.ch||'')+' '+(it.pit||'')+' '+(it.a3||'')).toLowerCase();if(it.sc&&!Array.isArray(it.sc))it.sc=[it.sc.voice,it.sc.cp,it.sc.design,it.sc.service];});
-const DIMS=[["c","分類",["客廳","廚房","房間","浴室","家電","玄關陽台","痛點解法","特價電器家具","品牌排行榜","高雄設計公司","設計好點子"]],["ch","頻道專區",["裝修小武郎","大蘇有室/大蘇講室","幸福空間","設計家","100室內設計","國際智家設計師Gabo"]],
+/* 家具／電器細分類：只看標題＋摘要（不看 A3 對照，避免每筆都沾沙發冰箱），一筆可多類 */
+const 細分規則={furn:[["沙發",/沙發/],["床墊",/床墊|床垫/],["桌椅",/餐桌|書桌|茶几|邊桌|工作桌|化妝桌|椅/],["櫃類",/櫃|衣櫥/],["燈具",/燈具|吊燈|落地燈|檯燈|軌道燈|筒燈|嵌燈|吸頂燈|照明/]],
+appl:[["冰箱",/冰箱/],["洗衣",/洗衣機|洗脫烘|乾衣機/],["冷氣",/冷氣|空調/],["電視",/電視/],["廚電",/廚電|烤箱|洗碗機|抽油煙機|排油煙機|瓦斯爐|電磁爐|IH爐|微波爐|氣炸鍋|電子鍋|電鍋|烘碗機/],["淨水",/淨水|軟水|濾水/],["瞬熱",/瞬熱|櫥下型.*熱|即熱/]]};
+DATA.forEach((it,i)=>{it._seq=i;const _tx=it.t+' '+it.d;it.furn=細分規則.furn.filter(([,r])=>r.test(_tx)).map(([n])=>n);it.appl=細分規則.appl.filter(([,r])=>r.test(_tx)).map(([n])=>n);it._q=(it.t+' '+it.d+' '+(Array.isArray(it.c)?it.c.join(' '):it.c)+' '+it.s.join(' ')+' '+(it.ch||'')+' '+(it.pit||'')+' '+(it.a3||'')+' '+it.furn.join(' ')+' '+it.appl.join(' ')).toLowerCase();if(it.sc&&!Array.isArray(it.sc))it.sc=[it.sc.voice,it.sc.cp,it.sc.design,it.sc.service];});
+const DIMS=[["c","分類",["客廳","廚房","房間","浴室","家電","玄關陽台","痛點解法","特價電器家具","品牌排行榜","高雄設計公司","設計好點子"]],["furn","家具細分",["沙發","床墊","桌椅","櫃類","燈具"]],["appl","電器細分",["冰箱","洗衣","冷氣","電視","廚電","淨水","瞬熱"]],["ch","頻道專區",["裝修小武郎","大蘇有室/大蘇講室","幸福空間","設計家","100室內設計","國際智家設計師Gabo"]],
 ["s","風格",["北歐","日式","北歐日式","現代","無印","奶油","侘寂","工業","輕奢","美式"]],
 ["b","預算",["30萬內","30-60萬","60-100萬","100萬以上"]],
 ["p","坪數",["小坪數","20-30坪","30坪以上"]],["h","屋況",["新成屋","中古屋","老屋翻新"]],
@@ -210,7 +213,7 @@ function renderActive(){const parts=[];
  bar.innerHTML=parts.length?'已選：'+parts.map(x=>'<span class="act">'+x+'</span>').join('')+'<button onclick="resetAll()">清除全部 ✕</button>':'';}
 function renderFilters(){ /* 快篩＋進階抽屜，即時計數、0筆反灰 */
  let h='';DIMS.forEach(([k,label,opts],i)=>{
-  if(i===4)h+='<button class="ghost" onclick="document.getElementById(\'adv\').classList.toggle(\'open\')">進階篩選（坪數/屋況/色系/建材/智能/寵物小孩/風水）▾</button><div id="adv">';
+  if(i===6)h+='<button class="ghost" onclick="document.getElementById(\'adv\').classList.toggle(\'open\')">進階篩選（坪數/屋況/色系/建材/智能/寵物小孩/風水）▾</button><div id="adv">';
   h+='<div class="frow"><h3>'+label+'</h3><div class="chips">';
   h+='<button class="chip'+(!sel[k]?' on':'')+'" onclick="setSel(\''+k+'\',\'\')">全部</button>';
   opts.forEach(o=>{const n=DATA.filter(it=>match(it,k)&&(Array.isArray(it[k])?it[k].includes(o):it[k]===o)).length;
@@ -248,7 +251,7 @@ function painTxt(it){if(it.pit)return cleanTxt(it.pit).replace(/^痛點提醒：
  return '套用前先對照自家坪數、尺寸、預算與生活習慣，勿直接照抄。';}
 function keybox(it){return '<div class="keybox"><p><b>亮點：</b>'+highlight(it)+'</p><p class="pain"><b>痛點／注意：</b>'+painTxt(it)+'</p></div>';}
 function card(it){ /* 卡片預設收合：標題＋標籤＋白底區 */
- const tags=[...it.s,it.p,it.b].map(x=>'<span>'+x+'</span>').join('')
+ const tags=[...it.furn,...it.appl,...it.s,it.p,it.b].map(x=>'<span>'+x+'</span>').join('')
   +(it.a3?'<span class="a3tag">A3對照</span>':'');
  const meta='<div class="meta"><span class="dateTag">發布 '+(/^\d{4}-\d{2}-\d{2}$/.test(it.pub||'')?it.pub:'未查到')+'</span>'
   +(it.ch?'<span>'+it.ch+'</span>':'')
@@ -261,7 +264,8 @@ function card(it){ /* 卡片預設收合：標題＋標籤＋白底區 */
 function detail(it){let h=keybox(it)+'<p><b>詳細重點：</b>'+it.d+'</p>';
  if(it.ch)h+='<p><b>頻道專區：</b>'+it.ch+'<br><b>預算：</b>'+(it.bud||'未公開')+'　<b>坪數：</b>'+(it.ping2||'未公開')
  +'<br><b>時間戳：</b>'+(it.ts&&it.ts.length?it.ts.join('；'):'原片未公開章節')+(it.pit?'<br><b>避坑：</b>'+it.pit:'')+'</p>';
- if(it.a3)h+='<p><b>以山Ai對照：</b>'+it.a3+'</p>';
+ if(it.furn.length||it.appl.length)h+='<p><b>細分類：</b>'+[...it.furn.map(x=>'家具・'+x),...it.appl.map(x=>'電器・'+x)].join('、')+'</p>';
+  if(it.a3)h+='<p><b>以山Ai對照：</b>'+it.a3+'</p>';
  if(it.price)h+='<p><span class="price">NT$'+it.price.toLocaleString()+'</span> 抓價日期 '+it.grab+' '
   +(stale(it)?'<span class="stale">待複查／可能已結束</span>':'<span class="fresh">7天內查核</span>')+'</p>';
  if(it.sc){const L=['聲量30%','CP值25%','設計20%','售後25%'];
