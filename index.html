@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-Hant"><head>
-<!-- 裝潢靈感與採購攻略：程式說明、分類風格篩選、痛點特價排行榜、以山Ai專區，備註能中文就中文 --><meta charset="utf-8">
+<!-- 裝潢靈感家：程式說明、分類風格篩選、痛點特價排行榜、以山Ai專區，備註能中文就中文 --><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light"><link rel="icon" href="data:,">
-<title>裝潢靈感與採購攻略</title>
+<title>裝潢靈感家</title>
 <style>
 /* ===== 小叮噹藍白外框；照片/卡片區純白底保色準 ===== */
 *{box-sizing:border-box}body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;background:#eaf6fd;color:#17324a;padding-bottom:calc(76px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
@@ -88,8 +88,8 @@ footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
 }
 @media(min-width:1500px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}} /* 超寬螢幕卡片 4 欄 */
 @media(min-width:1024px) and (hover:hover){.card{transition:transform .15s,box-shadow .15s}.card:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0096d622}}
-</style><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="裝潢攻略"><meta name="theme-color" content="#039be5"></head><body>
-<header><div class="bell">鈴</div><b>裝潢靈感與採購攻略</b>
+</style><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="裝潢靈感家"><meta name="theme-color" content="#039be5"></head><body>
+<header><div class="bell">鈴</div><b>裝潢靈感家</b>
 <button class="hbtn" id="installBtn">安裝App</button><button class="hbtn" onclick="openModal('logModal')">更新紀錄</button>
 <button class="hbtn" onclick="openModal('favModal')">收藏碼</button></header>
 <main>
@@ -103,7 +103,7 @@ footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
 
 <div class="bar">
 <input id="q" type="search" placeholder="搜尋：冰箱、鞋櫃、北歐、壁癌…" aria-label="搜尋">
-<select id="sort" aria-label="排序"><option value="rec">排序：A3推薦優先</option><option value="new">查核日期新→舊</option><option value="plo">價格低→高</option><option value="phi">價格高→低</option><option value="score">排行榜分數</option></select>
+<select id="sort" aria-label="排序"><option value="new" selected>排序：最新優先（新→舊）</option><option value="rec">A3推薦優先</option><option value="plo">價格低→高</option><option value="phi">價格高→低</option><option value="score">排行榜分數</option></select>
 <button class="ghost on" id="a3Btn" onclick="toggleA3()">以山Ai專區</button>
 <button class="ghost" id="favBtn" onclick="toggleFavOnly()">只看收藏</button>
 <button class="primary" onclick="resetAll()">看全部 747筆</button>
@@ -118,7 +118,7 @@ footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
 
 <nav><button onclick="scrollTo({top:0,behavior:'smooth'})">首頁</button><button onclick="document.getElementById('filters').scrollIntoView({behavior:'smooth'})">分類篩選</button><button onclick="toggleFavOnly(true)">我的收藏</button><button onclick="document.getElementById('a3zone').scrollIntoView({behavior:'smooth'})">以山Ai專區</button><button onclick="openModal('logModal')">更新紀錄</button></nav>
 
-<div class="modal" id="logModal"><div class="sheet"><h2>更新紀錄</h2>
+<div class="modal" id="logModal"><div class="sheet"><h2>更新紀錄</h2><p><b>2027-01-01 改名「裝潢靈感家」＋預設最新優先</b>：網站與 App 名稱改為裝潢靈感家；最新設計點子、特價、家具預設排最前面（依查核日期新→舊，同日以最新加入在前），每天凌晨檢查新點子／新特價／新家具行／好產品並更新。</p>
 <p><b>2027-01-01 新增國際智家設計師Gabo頻道專區（新增 83 支，總數 747 筆）</b>：暴力式掃描 Gabo Shorts/影片，擷錄裝修建議/痛點/設計建議 83 支（其中痛點型 57 支雙分類歸入痛點解法），嵌入原片＋中文重點＋避坑＋以山Ai對照；頻道專區新增「國際智家設計師Gabo」可單看並與分類交叉計數。搜尋索引未收錄的影片未編造，凌晨排程續掃補齊。</p>
 <p><b>2027-01-01 痛點解法補頻道專區（總數仍 664 筆）</b>：裝修小武郎 21 支＋大蘇有室/大蘇講室 34 支痛點影片（避坑/後悔/災難/地雷/錢坑等）改雙分類，同時歸入「設計好點子」與「痛點解法」，痛點解法 38→93 筆；點痛點解法時頻道專區正常顯示計數不再全反灰。頻道名正名為大蘇有室。</p>
 <p><b>2027-01-01 電腦版寬版優化（資料仍 664 筆）</b>：電腦版（1024px 以上）改 1400px 寬容器、左側篩選側欄固定跟隨捲動、卡片 3 欄（超寬螢幕 4 欄）、影片不溢出、無橫向捲動；手機版維持原樣。</p>
@@ -144,7 +144,7 @@ footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
 另加真實特價（附抓價日，7天轉待複查）與高雄設計公司（官網查證）；更新寫入更新紀錄，同步 GitHub 中文 commit 後驗證公開版。 */
 const DATA=JSON.parse(document.getElementById('data').textContent);
 /* 排行榜分數格式統一：物件轉陣列，避免卡片渲染中斷 */
-DATA.forEach(it=>{if(it.sc&&!Array.isArray(it.sc))it.sc=[it.sc.voice,it.sc.cp,it.sc.design,it.sc.service];});
+DATA.forEach((it,i)=>{it._seq=i;if(it.sc&&!Array.isArray(it.sc))it.sc=[it.sc.voice,it.sc.cp,it.sc.design,it.sc.service];});
 const DIMS=[["c","分類",["客廳","廚房","房間","浴室","家電","玄關陽台","痛點解法","特價電器家具","品牌排行榜","高雄設計公司","設計好點子"]],["ch","頻道專區",["裝修小武郎","大蘇有室/大蘇講室","幸福空間","設計家","100室內設計","國際智家設計師Gabo"]],
 ["s","風格",["北歐","日式","北歐日式","現代","無印","奶油","侘寂","工業","輕奢","美式"]],
 ["b","預算",["30萬內","30-60萬","60-100萬","100萬以上"]],
@@ -184,7 +184,7 @@ function render(){renderFilters();
  let list=DATA.filter(it=>match(it));
  const so=$('sort').value;
  list.sort((a,b)=>so==='plo'?(a.price||1e9)-(b.price||1e9):so==='phi'?(b.price||0)-(a.price||0)
-  :so==='score'?score(b)-score(a):so==='new'?b.chk.localeCompare(a.chk)
+  :so==='score'?score(b)-score(a):so==='new'?(b.chk||'').localeCompare(a.chk||'')||b._seq-a._seq
   :(b.a3?1:0)-(a.a3?1:0)||score(b)-score(a));
  $('count').textContent='共 '+list.length+' 筆'+(a3Only?'（以山Ai專區）':'')+(sel.s?'・'+sel.s:'')+'・收藏 '+favs.size+' 筆';
  $('grid').innerHTML=list.length?list.map(card).join(''):'<div class="empty">這個組合 0 筆，換個篩選或點「看全部 747筆」。</div>';}
@@ -219,7 +219,7 @@ function toggleFav(id){favs.has(id)?favs.delete(id):favs.add(id);
 function toggleA3(){a3Only=!a3Only;$('a3Btn').classList.toggle('on',a3Only);render();}
 function toggleFavOnly(scroll){favOnly=!favOnly;$('favBtn').classList.toggle('on',favOnly);render();
  if(scroll)document.getElementById('grid').scrollIntoView({behavior:'smooth'});}
-function resetAll(){sel={};a3Only=false;favOnly=false;$('q').value='';
+function resetAll(){sel={};a3Only=false;favOnly=false;$('q').value='';$('sort').value='new';
  $('a3Btn').classList.remove('on');$('favBtn').classList.remove('on');render();}
 function openModal(id){$(id).classList.add('open');}
 function closeModal(id){$(id).classList.remove('open');}

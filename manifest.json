@@ -1,6 +1,6 @@
 {
   "background_color": "#e3f2fd",
-  "description": "裝潢靈感與採購攻略：客廳廚房房間浴室家電分類、風格篩選、痛點解法、特價電器家具、品牌排行榜、以山Ai A3 v9專區",
+  "description": "裝潢靈感家：最新設計點子、痛點解法、特價電器家具、品牌排行榜、高雄設計公司、以山Ai A3專區，每天凌晨更新、最新優先",
   "display": "standalone",
   "icons": [
     {
@@ -29,9 +29,9 @@
     }
   ],
   "lang": "zh-TW",
-  "name": "裝潢靈感與採購攻略",
+  "name": "裝潢靈感家",
   "scope": "./",
-  "short_name": "裝潢攻略",
+  "short_name": "裝潢靈感家",
   "start_url": "./index.html",
   "theme_color": "#039be5",
   "id": "./index.html"
