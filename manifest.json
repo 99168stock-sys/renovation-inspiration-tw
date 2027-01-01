@@ -1,1 +1,38 @@
-{"background_color": "#e3f2fd", "description": "裝潢靈感與採購攻略：客廳廚房房間浴室家電分類、風格篩選、痛點解法、特價電器家具、品牌排行榜、以山Ai A3 v9專區", "display": "standalone", "icons": [{"purpose": "any", "sizes": "any", "src": "icon.svg", "type": "image/svg+xml"}], "lang": "zh-TW", "name": "裝潢靈感與採購攻略", "scope": "./", "short_name": "裝潢攻略", "start_url": "./index.html", "theme_color": "#039be5"}
+{
+  "background_color": "#e3f2fd",
+  "description": "裝潢靈感與採購攻略：客廳廚房房間浴室家電分類、風格篩選、痛點解法、特價電器家具、品牌排行榜、以山Ai A3 v9專區",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "lang": "zh-TW",
+  "name": "裝潢靈感與採購攻略",
+  "scope": "./",
+  "short_name": "裝潢攻略",
+  "start_url": "./index.html",
+  "theme_color": "#039be5",
+  "id": "./index.html"
+}

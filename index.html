@@ -53,9 +53,9 @@ nav button{flex:1;background:none;border:0;padding:10px 2px;font-weight:700;colo
 .sheet textarea{width:100%;min-height:90px;border:2px solid #9fd8f5;border-radius:12px;padding:10px}
 .empty{background:#fff;border-radius:16px;padding:28px;text-align:center}
 footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
-</style><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#039be5"></head><body>
+</style><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="裝潢攻略"><meta name="theme-color" content="#039be5"></head><body>
 <header><div class="bell">鈴</div><b>裝潢靈感與採購攻略</b>
-<button class="hbtn" onclick="openModal('logModal')">更新紀錄</button>
+<button class="hbtn" id="installBtn">安裝App</button><button class="hbtn" onclick="openModal('logModal')">更新紀錄</button>
 <button class="hbtn" onclick="openModal('favModal')">收藏碼</button></header>
 <main>
 <!-- ===== 以山Ai A3 v9 專區（首頁預設） ===== -->
@@ -189,4 +189,7 @@ function importFav(){try{const ids=atob($('favCode').value.trim()).split(',').fi
  catch(e){$('favMsg').textContent='收藏碼格式不對，請確認整段複製。';}}
 $('q').addEventListener('input',render);$('sort').addEventListener('change',render);
 render();
-</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script></body></html>
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+// 安裝 App：瀏覽器給安裝提示時一鍵安裝，沒提示時教手動加入主畫面
+let 安裝提示=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();安裝提示=e;});
+document.getElementById('installBtn').onclick=async()=>{if(安裝提示){安裝提示.prompt();await 安裝提示.userChoice;安裝提示=null;}else{alert('安裝方式：Android Chrome 點右上選單「安裝應用程式／加到主畫面」；iPhone Safari 點分享「加入主畫面」。若已安裝過，請先移除舊圖示再重新整理。');}};</script></body></html>
