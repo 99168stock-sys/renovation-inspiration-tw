@@ -8,9 +8,9 @@
 import re, json, sys, collections, os
 
 BASELINE = {
-    'items': 747,          # 總筆數基準（少超過 10% 擋）
+    'items': 768,          # 總筆數基準（少超過 10% 擋）
     'dup_url_groups': 12,  # 重複連結組數（同來源拆多卡，見 README 分型清單）
-    'pub_missing': 603,    # 發布日期未查到
+    'pub_missing': 613,  # 2027-01-01 Frank批次21筆中10筆發布日查不到（搜尋索引UNKNOWN），誠實標尚未查核，基準隨新頻道批次調整    # 發布日期未查到
     'deal_no_exp': 100,    # 特價無到期日（以抓價日+2天為展示上限）
     'a3_canned': 0,        # A3 罐頭套句（2027-01-01 已撤 152 筆，基準歸零）
     'added_missing': 747,  # 本站收錄日未記錄（新資料必填 added，缺失不可再增加）
