@@ -53,6 +53,41 @@ nav button{flex:1;background:none;border:0;padding:10px 2px;font-weight:700;colo
 .sheet textarea{width:100%;min-height:90px;border:2px solid #9fd8f5;border-radius:12px;padding:10px}
 .empty{background:#fff;border-radius:16px;padding:28px;text-align:center}
 footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
+
+/* ===== 電腦版寬版優化（>=1024px）：容器 1400px、左側篩選側欄＋右側卡片多欄；768px 以下手機版完全不動 ===== */
+@media(min-width:1024px){
+ html,body{overflow-x:clip} /* 防橫向捲動；clip 不會弄壞 sticky 頁首 */
+ body{padding-bottom:104px} /* 留給底部浮動導覽列，不遮住頁尾 */
+ header{padding:12px max(24px,calc((100% - 1400px)/2 + 24px))} /* 頁首內容跟 1400px 容器對齊 */
+ header b{min-width:0}
+ main{max-width:1400px;margin:auto;padding:20px 24px 8px;display:grid;grid-template-columns:280px minmax(0,1fr);column-gap:20px;row-gap:14px;grid-template-areas:"hero hero" "bar bar" "filters count" "filters grid" "footer footer";align-items:start}
+ .hero{grid-area:hero;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+ .hero .txt{padding:24px}.hero h1{font-size:32px}
+ .hero img{width:100%;height:100%;max-height:520px;object-fit:contain} /* 格局圖完整顯示不裁切 */
+ .bar{grid-area:bar;margin:0;min-width:0}.bar input{min-width:0}
+ /* 篩選側欄：跟著捲動固定在左側，太長時側欄自己捲，不卡死整頁 */
+ .filters{grid-area:filters;position:sticky;top:76px;max-height:calc(100vh - 96px);overflow-y:auto;overscroll-behavior:contain;margin:0;min-width:0}
+ .filters>button.ghost{display:none} /* 電腦版空間夠，進階篩選直接展開，不用抽屜按鈕 */
+ #adv{display:block}
+ #count{grid-area:count;margin:2px 2px 0;min-width:0}
+ .grid{grid-area:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;min-width:0}
+ footer{grid-area:footer;min-width:0}
+ .card{min-width:0}
+ /* 卡片：標題區＋下方大縮圖，窄欄也不擠壓標題 */
+ .visual{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px 12px;padding:14px}
+ .visual>div{min-width:0}
+ .visual h2{font-size:17px;overflow-wrap:anywhere}
+ .icon{width:44px;height:44px;font-size:20px}
+ .thumb{grid-column:1/-1;width:100%;height:108px;margin:0}
+ .detail iframe,.detail img,.detail video{width:100%;max-width:100%;display:block} /* 影片不溢出卡片 */
+ iframe{max-width:100%}
+ /* 底部導覽改置中浮動膠囊，不再整條貼滿寬螢幕 */
+ nav{left:50%;right:auto;transform:translateX(-50%);bottom:14px;width:min(760px,calc(100% - 32px));border:2px solid #0096d6;border-radius:999px;box-shadow:0 6px 24px #0003;padding-bottom:0;overflow:hidden}
+ .sheet{max-width:640px}
+ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #ffd83d;outline-offset:2px}
+}
+@media(min-width:1500px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}} /* 超寬螢幕卡片 4 欄 */
+@media(min-width:1024px) and (hover:hover){.card{transition:transform .15s,box-shadow .15s}.card:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0096d622}}
 </style><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="裝潢攻略"><meta name="theme-color" content="#039be5"></head><body>
 <header><div class="bell">鈴</div><b>裝潢靈感與採購攻略</b>
 <button class="hbtn" id="installBtn">安裝App</button><button class="hbtn" onclick="openModal('logModal')">更新紀錄</button>
@@ -84,6 +119,7 @@ footer{color:#5b7a90;font-size:13px;line-height:1.6;padding:18px 4px}
 <nav><button onclick="scrollTo({top:0,behavior:'smooth'})">首頁</button><button onclick="document.getElementById('filters').scrollIntoView({behavior:'smooth'})">分類篩選</button><button onclick="toggleFavOnly(true)">我的收藏</button><button onclick="document.getElementById('a3zone').scrollIntoView({behavior:'smooth'})">以山Ai專區</button><button onclick="openModal('logModal')">更新紀錄</button></nav>
 
 <div class="modal" id="logModal"><div class="sheet"><h2>更新紀錄</h2>
+<p><b>2027-01-01 電腦版寬版優化（資料仍 664 筆）</b>：電腦版（1024px 以上）改 1400px 寬容器、左側篩選側欄固定跟隨捲動、卡片 3 欄（超寬螢幕 4 欄）、影片不溢出、無橫向捲動；手機版維持原樣。</p>
 <p><b>2027-01-01 大蘇有室＋裝修小武郎全掃擷錄（新增 65 筆，總數 664 筆）</b>：大蘇有室 @dashutalks（179部）擷錄好點子痛點 38 支、裝修小武郎 27 支，嵌入原片＋中文重點＋避坑＋以山Ai適用，頻道專區可單看。</p>
 <p><b>2027-01-01 凌晨更新（本次新增 48 筆，總數 599 筆）</b>：全掃 YouTube 五頻道新增影片 35 支（裝修小武郎 7／大蘇有事・大蘇講室 0，僅既有1支、頻道正式名未能證實，不湊數／幸福空間 9／設計家 9／100室內設計 10），每支嵌入原片＋中文重點，頻道專區標時間戳（原片有章節才寫、沒有寫未公開）、預算、坪數、以山Ai適用與避坑；新增真實特價 8 筆（大全聯電器尾牙派對，活動至 2027-02-18，抓價 2027-01-01）與高雄設計公司 5 家（官網查證，未公開設計費者明寫未公開）。篩選新增「頻道專區」一列，可單看某頻道並與分類風格交叉計數。</p>
 <p><b>2027-01-01 擴充版上線</b>：新增 551筆真實驗證資料（客廳38／廚房38／房間37／浴室37／家電38／玄關陽台37／痛點38／特價38／排行榜36／高雄設計公司32／設計好點子42），來源含設計家 Searchome、100室內設計、幸福空間 YouTube、IKEA／宜得利通路、momo、PChome 等，逐筆附來源網址。</p>
