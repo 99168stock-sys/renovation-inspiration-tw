@@ -8,9 +8,9 @@
 import re, json, sys, collections, os
 
 BASELINE = {
-    'items': 942,          # 總筆數基準（少超過 10% 擋）
+    'items': 1101,          # 總筆數基準（少超過 10% 擋）
     'dup_url_groups': 12,  # 重複連結組數（同來源拆多卡，見 README 分型清單）
-    'pub_missing': 755,  # 店家卡無發布日（2027-01-02擴充93家誠實標尚未查核，基準隨店家批次調整）    # 發布日期未查到
+    'pub_missing': 914,  # 店家卡無發布日（2027-01-02擴充93家誠實標尚未查核，基準隨店家批次調整）    # 發布日期未查到
     'deal_no_exp': 100,    # 特價無到期日（以抓價日+2天為展示上限）
     'a3_canned': 0,        # A3 罐頭套句（2027-01-01 已撤 152 筆，基準歸零）
     'added_missing': 747,  # 本站收錄日未記錄（新資料必填 added，缺失不可再增加）
@@ -58,7 +58,7 @@ def main():
     if missing: fails.append(f'必要欄位缺失 {missing[:10]}（共 {len(missing)}）')
     if len(data) < BASELINE['items'] * 0.9:
         fails.append(f"筆數 {len(data)} 比基準 {BASELINE['items']} 少超過 10%（疑似抓取失敗，保留昨天版本）")
-    urls = collections.Counter(x.get('u') for x in data if x.get('u'))
+    urls = collections.Counter(x.get('u') for x in data if x.get('u') and x.get('c')!='家電家具推薦')  # 推薦專區同一討論串可推薦多款，同連結多卡屬正常
     stats = {
         'items': len(data),
         'dup_url_groups': sum(1 for n in urls.values() if n > 1),
