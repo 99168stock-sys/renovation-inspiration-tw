@@ -1,0 +1,860 @@
+{
+ "new": [
+  {
+   "name": "博裕企業行（Panasonic經銷）",
+   "city": "高雄市",
+   "district": "鼓山區",
+   "addr": "高雄市鼓山區華榮路592號",
+   "url": "https://m.facebook.com/Boyoceo/",
+   "r": 4.9,
+   "n": 74,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/place/fr0grdypj9z",
+   "read": 2,
+   "good": [
+    {
+     "t": "到府丈量、規格與故障原因講清楚，報價合理",
+     "n": null
+    },
+    {
+     "t": "安裝維修效率高、施工維持整潔",
+     "n": null
+    },
+    {
+     "t": "態度親切，會教使用、送貨快",
+     "n": null
+    }
+   ],
+   "bad": [
+    {
+     "t": "旺季排程久（PTT原PO稱當時沒辦法裝、要排很久）",
+     "n": null
+    }
+   ],
+   "sum": "適合鼓山/左營想裝Panasonic、重視施工品質的人；旺季先問排程，價格是否優惠PTT推薦者未保證。",
+   "warn": "74則4.9星偏高但非全5星；PTT推薦集中同一推薦者兩篇，樣本有限。",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 2,
+     "neg": 0,
+     "note": "2023/2024兩篇推施工品質、年輕老闆專業、第一代到場監督；原PO回報排程久",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1719971362.A.FAF.html"
+    },
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 0,
+     "note": "2023前鎮Panasonic詢問串推薦",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1681135714.A.045.html"
+    }
+   ],
+   "serviceKH": "高雄店面；跨縣市安裝售後未查到"
+  },
+  {
+   "name": "裕成電器行",
+   "city": "高雄市",
+   "district": "鳳山區",
+   "addr": "高雄市鳳山區甲智路160號",
+   "url": "https://www.facebook.com/yc.eas2000",
+   "r": 4.5,
+   "n": 182,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/places?ids=bgs9308rwkq&lang=zh-Hant",
+   "read": 1,
+   "good": [
+    {
+     "t": "多品牌電視冰箱洗衣機冷氣可一次詢價",
+     "n": null
+    },
+    {
+     "t": "經營20餘年，免費看現場、可配合設計師規劃空調（業者自述）",
+     "n": null
+    }
+   ],
+   "bad": [],
+   "sum": "適合鳳山想多品牌比價、冷氣配合裝潢規劃的人；社群只有1則點名推薦，下單前確認安裝工班與保固。",
+   "warn": "182則4.5星較不像灌水；好評主題exa未給逐則，good含業者自述已註明。",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 0,
+     "note": "2023串回覆『鳳山甲智路，裕成電器行』",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1681135714.A.045.html"
+    }
+   ],
+   "serviceKH": "高雄店面；跨縣市未查到"
+  },
+  {
+   "name": "豐益電器有限公司",
+   "city": "高雄市",
+   "district": "鳳山區",
+   "addr": "高雄市鳳山區五甲二路272號",
+   "url": "https://mygov.tw/company/23821606",
+   "r": null,
+   "n": null,
+   "src": "未查到Google星等（exa搜尋到的是豐益水電行青年路，非本店，不採用）",
+   "rvUrl": "https://www.pttweb.cc/bbs/Kaohsiung/M.1613450865.A.690",
+   "read": 2,
+   "good": [
+    {
+     "t": "PTT網友冷氣洗衣機等家電都在此買",
+     "n": null
+    },
+    {
+     "t": "老牌子服務好（PTT回覆）",
+     "n": null
+    },
+    {
+     "t": "做工細（PTT建議先找好型號再問價格）",
+     "n": null
+    }
+   ],
+   "bad": [],
+   "sum": "適合五甲在地、已選好型號想問現金價與安裝的人；查不到Google星等，先電話確認營業與安裝範圍。",
+   "warn": "1990年設立登記；無星等可查，勿與豐益水電行混淆。",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 2,
+     "neg": 0,
+     "note": "2021五甲瑞隆串兩人推五甲二路272號；2023串推豐益做工細",
+     "url": "https://www.pttweb.cc/bbs/Kaohsiung/M.1613450865.A.690"
+    }
+   ],
+   "serviceKH": "高雄店面；跨縣市未查到"
+  },
+  {
+   "name": "名勵企業有限公司",
+   "city": "高雄市",
+   "district": "三民區",
+   "addr": "高雄市三民區九如二路452號",
+   "url": "https://www.iyp.com.tw/073112211",
+   "r": 5.0,
+   "n": 3,
+   "src": "Google評價（exa彙整，登記名為同址『大同家電資訊-高雄明勵店』，名稱不完全一致）",
+   "rvUrl": "https://exa.ai/library/place/pwy1bvhhrk1",
+   "read": 2,
+   "good": [
+    {
+     "t": "老闆有良心、售後服務可放心（PTT）",
+     "n": null
+    },
+    {
+     "t": "安裝手法與用料受推薦（PTT）",
+     "n": null
+    }
+   ],
+   "bad": [
+    {
+     "t": "價格稱不上多有競爭力（PTT推薦者自述）",
+     "n": null
+    }
+   ],
+   "sum": "適合重視售後與安裝用料、不只拚最低價的人；先確認零售接單方式。",
+   "warn": "僅3則5星，樣本太小且店名登記不一致，星等僅供參考；PTT兩篇為同一推薦者。",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 2,
+     "neg": 0,
+     "note": "2022電器行串與北高冷氣串推名勵售後/手法用料",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1659242946.A.B22.html"
+    },
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 0,
+     "note": "北高雄冷氣串再推",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1645619950.A.832.html"
+    }
+   ],
+   "serviceKH": "高雄店面；跨縣市未查到"
+  },
+  {
+   "name": "嘉彩冷氣",
+   "city": "高雄市",
+   "district": "大寮區",
+   "addr": "高雄市大寮區光明路一段941號",
+   "url": "http://www.jcnini.com/",
+   "r": 4.9,
+   "n": 232,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/place/jqr169m4jyn",
+   "read": 1,
+   "good": [
+    {
+     "t": "施工細節美觀，排水收邊、鑽孔保護到位",
+     "n": null
+    },
+    {
+     "t": "先照片或到府評估管線，報價清晰不臨時加價",
+     "n": null
+    },
+    {
+     "t": "PTT原PO稱老闆娘回覆仔細有禮、協助補助資料、趕時間盡快安排",
+     "n": null
+    }
+   ],
+   "bad": [
+    {
+     "t": "PTT原PO稱不是最便宜",
+     "n": null
+    }
+   ],
+   "sum": "適合重視接洽細心、補助文件與施工細節的人；地址新舊資料不一致，去前先確認。",
+   "warn": "232則4.9星偏高留意灌水；exa地址光明路一段941號，舊黃頁為苓雅區武營路545巷9號，可能搬遷，未查證哪個為現址。",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 0,
+     "note": "2021冷氣行串原PO更新選嘉彩，詳述接洽與補助協助",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1621832368.A.663.html"
+    }
+   ],
+   "serviceKH": "高雄店面；跨縣市未查到"
+  },
+  {
+   "name": "高雄益嘉冷氣",
+   "city": "高雄市",
+   "district": "鼓山區",
+   "addr": "高雄市鼓山區明倫路492巷18號",
+   "url": "https://m.facebook.com/%E9%AB%98%E9%9B%84%E7%9B%8A%E5%98%89%E5%86%B7%E6%B0%A3-882380278496177/",
+   "r": 4.7,
+   "n": 102,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/places?ids=lzn5h93gvdm&lang=zh-Hant",
+   "read": 1,
+   "good": [
+    {
+     "t": "PTT網友新屋室外機擺放問題由許先生解決，稱專業",
+     "n": null
+    },
+    {
+     "t": "三菱電機/國際/三洋/海爾經銷（業者自述）",
+     "n": null
+    }
+   ],
+   "bad": [],
+   "sum": "適合室外機位置受限、需規劃擺放的人；社群證據只有1則，先場勘報價再比。",
+   "warn": "102則4.7星；FB粉專自評5星18則不採計。",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 0,
+     "note": "2020鳳山冷氣串推益嘉許先生專業",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1588596486.A.A2F.html"
+    }
+   ],
+   "serviceKH": "高雄店面；跨縣市未查到"
+  },
+  {
+   "name": "壹號冷氣空調",
+   "city": "高雄市",
+   "district": "鳳山區",
+   "addr": "高雄市鳳山區民生路137號1樓",
+   "url": "https://page.line.me/a7405498",
+   "r": 5.0,
+   "n": 172,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/place/xtddytjp5gs",
+   "read": 2,
+   "good": [
+    {
+     "t": "場勘、選型、施工處理不錯（Mobile01）",
+     "n": null
+    },
+    {
+     "t": "價格透明、含鑽孔支架與清理，完工傳照片影片（exa摘要）",
+     "n": null
+    }
+   ],
+   "bad": [
+    {
+     "t": "價格跟網購比不算便宜（Mobile01推薦者自述）",
+     "n": null
+    }
+   ],
+   "sum": "適合鳳山重視施工品質勝過網購低價的人；先確認旺季排程。",
+   "warn": "172則全5.0星，高度留意好評灌水/邀評可能，勿只看星等。",
+   "community": [
+    {
+     "platform": "Mobile01",
+     "rec": 1,
+     "neg": 0,
+     "note": "2021串推壹號周老闆勘查選型施工",
+     "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6495390"
+    },
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 0,
+     "note": "2023南高雄清洗冷媒串點名壹號",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1679236147.A.887.html"
+    }
+   ],
+   "serviceKH": "高雄店面；跨縣市未查到"
+  },
+  {
+   "name": "展葉電器有限公司",
+   "city": "高雄市",
+   "district": "前金區",
+   "addr": "高雄市前金區六合二路181號1樓",
+   "url": "https://tw.sharp/sales/dealer-store",
+   "r": 5.0,
+   "n": 12,
+   "src": "Google評價（exa彙整，登記名為同址同電話『大葉電器有限公司』，名稱不一致）",
+   "rvUrl": "https://exa.ai/library/place/22qgcj4gjb0",
+   "read": 1,
+   "good": [
+    {
+     "t": "Mobile01網友去年裝大金，過程專業細心",
+     "n": null
+    },
+    {
+     "t": "安裝技術專業、報價實惠、施工整潔（exa摘要）",
+     "n": null
+    }
+   ],
+   "bad": [],
+   "sum": "適合前金/市區裝大金等品牌、要專業細心施工的人；先確認店名與接單窗口。",
+   "warn": "僅12則5星且登記名為大葉，留意灌水與名稱混淆。",
+   "community": [
+    {
+     "platform": "Mobile01",
+     "rec": 1,
+     "neg": 0,
+     "note": "2020高雄冷氣行串推展葉裝大金專業細心",
+     "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6131840"
+    }
+   ],
+   "serviceKH": "高雄店面；跨縣市未查到"
+  },
+  {
+   "name": "東隆電器東門門市",
+   "city": "台南市",
+   "district": "東區",
+   "addr": "台南市東區東門路三段226巷97弄2號",
+   "url": "https://www.panashop.com.tw/",
+   "r": 4.9,
+   "n": 76,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）；同址總公司辦公室另有3.6星42則",
+   "rvUrl": "https://exa.ai/library/place/w5zqvq2mc15",
+   "read": 3,
+   "good": [
+    {
+     "t": "PTT多人推價格、態度、售後，東門路展場好逛",
+     "n": null
+    },
+    {
+     "t": "Mobile01新家4台冷氣與家電在此買，服務不錯",
+     "n": null
+    },
+    {
+     "t": "網購大金給東隆安裝，親切不大小眼（PTT）",
+     "n": null
+    }
+   ],
+   "bad": [
+    {
+     "t": "同址總公司評價有報價溝通消極、送貨預約延遲等負評摘要",
+     "n": null
+    }
+   ],
+   "sum": "適合台南一次買齊家電冷氣、或網購後找安裝的人；高雄人先問仁武門市與安裝範圍。",
+   "warn": "門市4.9/76與總公司3.6/42並存，星等落差大，勿只看門市分。",
+   "community": [
+    {
+     "platform": "PTT Tainan",
+     "rec": 3,
+     "neg": 0,
+     "note": "2022/2025兩串多人推東隆價格售後、指定東門路",
+     "url": "https://www.ptt.cc/bbs/Tainan/M.1748501117.A.73E.html"
+    },
+    {
+     "platform": "Mobile01",
+     "rec": 1,
+     "neg": 0,
+     "note": "2025台南冷氣串推東隆",
+     "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7090753"
+    },
+    {
+     "platform": "PTT E-appliance",
+     "rec": 1,
+     "neg": 0,
+     "note": "2020台南冷氣串推中正路東隆安裝親切",
+     "url": "https://www.ptt.cc/bbs/E-appliance/M.1587555309.A.D27.html"
+    }
+   ],
+   "serviceKH": "官網列高雄仁武門市（鳳仁路10-6號，頁面曾標Coming soon，需確認是否營業）；LINE自述全台運送安裝售後系統"
+  },
+  {
+   "name": "宏偉數位家電安和店",
+   "city": "台南市",
+   "district": "安南區",
+   "addr": "台南市安南區安和路三段139號",
+   "url": "https://www.hongwe.com.tw",
+   "r": 4.2,
+   "n": 44,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/place/7fjj6jdl9qx",
+   "read": 3,
+   "good": [
+    {
+     "t": "PTT多人新家家電冷氣在此買，感受不錯",
+     "n": null
+    },
+    {
+     "t": "服務親切細心、線上維修建議、協助補助（exa摘要）",
+     "n": null
+    },
+    {
+     "t": "價格實惠",
+     "n": null
+    }
+   ],
+   "bad": [
+    {
+     "t": "價格透明度與安裝費偶有爭議",
+     "n": null
+    },
+    {
+     "t": "安裝品質參差、曾有現場損壞/留垃圾摘要",
+     "n": null
+    },
+    {
+     "t": "售後保固處理可能緩慢",
+     "n": null
+    }
+   ],
+   "sum": "適合台南安南/永康一次買齊、要補助協助的人；安裝費與工班先寫清楚。",
+   "warn": "4.2/44較不像灌水，負評具體；PTT推薦與Google負評並存。",
+   "community": [
+    {
+     "platform": "PTT Tainan",
+     "rec": 3,
+     "neg": 0,
+     "note": "2022/2024串多人推宏偉，含30幾萬家電在此買",
+     "url": "https://www.ptt.cc/bbs/Tainan/M.1723259898.A.534.html"
+    },
+    {
+     "platform": "PTT E-appliance",
+     "rec": 1,
+     "neg": 0,
+     "note": "2020台南冷氣串推宏偉",
+     "url": "https://www.ptt.cc/bbs/E-appliance/M.1587555309.A.D27.html"
+    }
+   ],
+   "serviceKH": "台南店面；是否服務高雄未查到"
+  },
+  {
+   "name": "信誠廚具",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "addr": "高雄市前鎮區三多二路381號",
+   "url": "https://www.xchome.com.tw/",
+   "r": 4.9,
+   "n": 163,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/place/1zbjsn75qqv",
+   "read": 1,
+   "good": [
+    {
+     "t": "廚電熱水器淨水實品展示，線上估價回覆快",
+     "n": null
+    },
+    {
+     "t": "安裝細心效率高、週日也服務（exa摘要）",
+     "n": null
+    },
+    {
+     "t": "論壇網友稱做過廚具、老闆實在",
+     "n": null
+    }
+   ],
+   "bad": [],
+   "sum": "適合廚房翻新、熱水器與淨水一次規劃，要合法燃氣承裝的人；先比三機與櫃體總價。",
+   "warn": "163則4.9星偏高留意邀評；官網『10000+案例/Google五星』為業者自述。",
+   "community": [
+    {
+     "platform": "PTT轉載論壇(life.faqs)",
+     "rec": 1,
+     "neg": 0,
+     "note": "2017廚具公司串網友推三多路信誠老闆實在（非PTT原文，證據較弱）",
+     "url": "https://life.faqs.tw/%E9%82%84%E8%AB%8B%E6%8E%A8%E8%96%A6%E5%BB%9A%E5%85%B7%E5%85%AC%E5%8F%B8-1488058264"
+    }
+   ],
+   "serviceKH": "官網自述高雄、台南、屏東到府服務"
+  },
+  {
+   "name": "文山冷氣冷凍工程行",
+   "city": "高雄市",
+   "district": "楠梓區",
+   "addr": "高雄市楠梓區盛昌街115號",
+   "url": "https://line.me/ti/p/LbgTr3blyu",
+   "r": 4.8,
+   "n": 29,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/place/1nmhsfyy821",
+   "read": 1,
+   "good": [
+    {
+     "t": "安裝維修專業細心、效率高、價格合理",
+     "n": null
+    },
+    {
+     "t": "準時並提前致電，損壞負責人立即承擔處理（exa摘要）",
+     "n": null
+    },
+    {
+     "t": "可用Line諮詢（PTT）",
+     "n": null
+    }
+   ],
+   "bad": [
+    {
+     "t": "夏季工期滿需提早預約",
+     "n": null
+    }
+   ],
+   "sum": "適合楠梓右昌一帶、習慣Line溝通的人；旺季提早約。",
+   "warn": "29則4.8星樣本小；PTT僅1則點名。",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 0,
+     "note": "2024楠梓冷氣串推文山、Line諮詢方便",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1728996955.A.38D.html"
+    }
+   ],
+   "serviceKH": "高雄店面；跨縣市未查到"
+  },
+  {
+   "name": "菁泰電器有限公司鼎華店",
+   "city": "高雄市",
+   "district": "三民區",
+   "addr": "高雄市三民區鼎華路238號",
+   "url": "https://www.facebook.com/supershop3909459/",
+   "r": 4.6,
+   "n": 147,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/place/2cxnyvsb9hk",
+   "read": 2,
+   "good": [
+    {
+     "t": "服務親切專業，優惠與產品講詳細，安裝前充分討論",
+     "n": null
+    },
+    {
+     "t": "出貨安裝迅速細心，價格性價比高",
+     "n": null
+    },
+    {
+     "t": "老闆維修出身、親自安裝維修（業者自述）",
+     "n": null
+    }
+   ],
+   "bad": [
+    {
+     "t": "PTT舊文稱滾筒洗衣機送來生鏽老闆不負責、冰箱經驗不好（2009年，年代久）",
+     "n": null
+    },
+    {
+     "t": "安裝偶有問題需聯繫服務站（exa摘要）",
+     "n": null
+    }
+   ],
+   "sum": "適合三民區買Panasonic等家電、看重老闆維修背景的人；大件家電驗貨與退換先講明。",
+   "warn": "147則4.6星；PTT負評為2009年舊文，僅作歷史參考。",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 0,
+     "note": "2014冷氣店家串1字推薦菁泰",
+     "url": "https://www.pttweb.cc/bbs/Kaohsiung/M.1405234084.A.DE0"
+    },
+    {
+     "platform": "PTT E-appliance",
+     "rec": 1,
+     "neg": 1,
+     "note": "2009串一推價格、一反推大件售後",
+     "url": "https://www.ptt.cc/bbs/E-appliance/M.1237085493.A.4F0.html"
+    }
+   ],
+   "serviceKH": "高雄店面（另有大昌一路172號）；跨縣市未查到"
+  },
+  {
+   "name": "集盛電器高雄中正商用門市",
+   "city": "高雄市",
+   "district": "苓雅區",
+   "addr": "高雄市苓雅區中正一路267號",
+   "url": "https://gshare.com.tw/",
+   "r": 4.5,
+   "n": 44,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/place/wn9fkmt957t",
+   "read": 1,
+   "good": [
+    {
+     "t": "店員親切專業，冰箱家電介紹詳細，價格實惠",
+     "n": null
+    },
+    {
+     "t": "商用空調影音家電規劃安裝一站式（官網）",
+     "n": null
+    }
+   ],
+   "bad": [
+    {
+     "t": "安裝品質與售後有爭議，排水阻塞/漏水摘要",
+     "n": null
+    },
+    {
+     "t": "配送維修聯繫延遲或無法聯繫摘要",
+     "n": null
+    }
+   ],
+   "sum": "適合商辦/店面空調影音家電統包規劃的人；住家小案先確認是否接、售後窗口寫明。",
+   "warn": "與現有集雅社中正旗艦同集團相關但為不同門市/品牌，勿混淆；44則4.5星。",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 0,
+     "note": "2023楠梓日立冷氣串1則推集盛電器",
+     "url": "https://www.pttweb.cc/bbs/Kaohsiung/M.1682156624.A.316"
+    }
+   ],
+   "serviceKH": "高雄門市；官網門市分類含台南屏東等地，跨縣市安裝售後範圍未查到明確說明"
+  },
+  {
+   "name": "千山淨水高雄門市",
+   "city": "高雄市",
+   "district": "苓雅區",
+   "addr": "高雄市苓雅區中山二路468號",
+   "url": "http://www.cswater.com.tw/",
+   "r": 4.8,
+   "n": 2539,
+   "src": "Google評價（exa彙整主題摘要，未讀逐則原文）",
+   "rvUrl": "https://exa.ai/library/place/6tlwzvn90xy",
+   "read": 3,
+   "good": [
+    {
+     "t": "廚下溫熱飲水機不佔桌面、隨時有過濾熱水",
+     "n": null
+    },
+    {
+     "t": "PTT心得稱口感無怪味、順口（產品心得非門市）",
+     "n": null
+    }
+   ],
+   "bad": [
+    {
+     "t": "Threads抱怨高雄門市濾芯預約排2-3週、改時間、電話難接",
+     "n": null
+    },
+    {
+     "t": "PTT高雄串質疑安裝後被推銷簽多年濾芯約、賣場未先告知",
+     "n": null
+    },
+    {
+     "t": "結帳等待久（exa摘要）",
+     "n": null
+    }
+   ],
+   "sum": "適合想看實機、要廚下淨水熱飲的人；簽濾芯長約前先算總成本與解約條件。",
+   "warn": "2539則4.8星量大但可能含邀評；社群負評集中客服與簽約，星等與社群落差大。",
+   "community": [
+    {
+     "platform": "Threads",
+     "rec": 0,
+     "neg": 1,
+     "note": "抱怨高雄門市濾芯預約與客服",
+     "url": "https://www.threads.com/@cph1002/post/DEjD-hETtNR"
+    },
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 0,
+     "neg": 1,
+     "note": "愛河家樂福購買後簽約疑問串",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1598549258.A.2C1.html"
+    },
+    {
+     "platform": "PTT E-appliance",
+     "rec": 1,
+     "neg": 0,
+     "note": "2014產品心得推薦（非高雄門市）",
+     "url": "https://www.ptt.cc/bbs/E-appliance/M.1418644857.A.582.html"
+    }
+   ],
+   "serviceKH": "高雄門市；跨縣市安裝售後未查到"
+  }
+ ],
+ "existing": [
+  {
+   "name": "力利冷氣",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 4,
+     "neg": 2,
+     "note": "多串推安裝；負評含洗冷氣久等、沼氣盒漏水、行政兩光",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1588596486.A.A2F.html"
+    },
+    {
+     "platform": "Mobile01",
+     "rec": 1,
+     "neg": 0,
+     "note": "報價比網購高約2千但安裝不錯",
+     "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6495390"
+    }
+   ]
+  },
+  {
+   "name": "保協空調",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 5,
+     "neg": 1,
+     "note": "多串超推專業態度；2021串稱保協報價貴蠻多",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1671278029.A.D34.html"
+    },
+    {
+     "platform": "PTT E-appliance",
+     "rec": 3,
+     "neg": 0,
+     "note": "台南串亦推保協價格實在態度專業（跨縣市口碑）",
+     "url": "https://www.ptt.cc/bbs/E-appliance/M.1587555309.A.D27.html"
+    }
+   ]
+  },
+  {
+   "name": "大順國鳳山",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 4,
+     "neg": 1,
+     "note": "價錢公道選擇多、師傅熟練；一則稱便宜但安裝普通",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1588596486.A.A2F.html"
+    }
+   ]
+  },
+  {
+   "name": "鴻汎",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 4,
+     "neg": 2,
+     "note": "價錢殺/走線美 vs 評價可怕、爛到可以，兩極",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1659242946.A.B22.html"
+    }
+   ]
+  },
+  {
+   "name": "南霸天燕巢",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 3,
+     "neg": 0,
+     "note": "2023楠梓日立串三人推燕巢南霸天",
+     "url": "https://www.pttweb.cc/bbs/Kaohsiung/M.1682156624.A.316"
+    }
+   ]
+  },
+  {
+   "name": "明陞楠梓",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 2,
+     "neg": 0,
+     "note": "2024串原PO稱老闆自信，另有剛裝完還不錯、買過國際牌",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1728996955.A.38D.html"
+    }
+   ]
+  },
+  {
+   "name": "齊昌楠梓",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 0,
+     "neg": 0,
+     "note": "2024串原PO列名單稱Google評價不錯，無回覆實測",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1728996955.A.38D.html"
+    },
+    {
+     "platform": "Facebook/部落格",
+     "rec": 1,
+     "neg": 0,
+     "note": "痞客邦文稱朋友推薦、CP值高、服務親切（疑似業配需留意）",
+     "url": "https://kelly051685.pixnet.net/blog/posts/11404893162"
+    }
+   ]
+  },
+  {
+   "name": "永漢允",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 0,
+     "neg": 1,
+     "note": "2021串稱最便宜、詢價回覆快，但約看場回覆慢（節錄）",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1621832368.A.663.html"
+    }
+   ]
+  },
+  {
+   "name": "棠揚空調",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 1,
+     "note": "原PO爬文多人推；2021串稱只裝四種品牌、無日立",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1671278029.A.D34.html"
+    }
+   ]
+  },
+  {
+   "name": "全國電子澄清/小港/前鎮中華",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 3,
+     "neg": 2,
+     "note": "推保固/找得到人 vs 安裝外包看運氣、工班品質難確認",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1678008457.A.AE3.html"
+    },
+    {
+     "platform": "Mobile01",
+     "rec": 1,
+     "neg": 1,
+     "note": "2025北高大金串推全國安裝費正常；2018串抱怨外包弄得亂七八糟",
+     "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7184695"
+    }
+   ]
+  },
+  {
+   "name": "燦坤仁武中華/至美超越/華榮",
+   "community": [
+    {
+     "platform": "PTT Kaohsiung",
+     "rec": 1,
+     "neg": 1,
+     "note": "光華燦坤派工師傅不錯 vs 賣場派工看運氣",
+     "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1678008457.A.AE3.html"
+    }
+   ]
+  }
+ ]
+}
